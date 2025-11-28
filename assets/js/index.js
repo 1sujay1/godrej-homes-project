@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", function () {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        project: projectName ?? "GODREJ_HOMES_PROJECT",
+        project: projectName || "GODREJ_HOMES_PROJECT",
         name,
         email,
         phone: mobile,
